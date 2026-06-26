@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery — CodeAlpha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-top">
+      <h1 class="header-title">📸 Photo Gallery</h1>
+      <button class="theme-toggle" id="themeToggle" title="Toggle Theme">🌙</button>
+    </div>
+    <p class="header-sub">Explore stunning moments from around the world</p>
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" class="search-input" placeholder="🔍  Search photos..." />
+    </div>
+  </header>
+
+  <section class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All <span class="count" id="count-all"></span></button>
+    <button class="filter-btn" data-filter="nature">🌿 Nature <span class="count" id="count-nature"></span></button>
+    <button class="filter-btn" data-filter="city">🏙️ City <span class="count" id="count-city"></span></button>
+    <button class="filter-btn" data-filter="animals">🐾 Animals <span class="count" id="count-animals"></span></button>
+    <button class="filter-btn" data-filter="abstract">🎨 Abstract <span class="count" id="count-abstract"></span></button>
+    <button class="filter-btn" data-filter="fashion">👗 Fashion <span class="count" id="count-fashion"></span></button>
+    <button class="filter-btn" data-filter="food">🍔 Food <span class="count" id="count-food"></span></button>
+    <button class="filter-btn" data-filter="favourites">❤️ Favourites <span class="count" id="count-favourites"></span></button>
+  </section>
+
+  <main class="gallery-grid" id="gallery-grid"></main>
+
+  <div class="no-results" id="noResults" style="display:none">
+    <p>😔 No photos found for "<span id="searchTerm"></span>"</p>
+  </div>
+
+  <button class="scroll-top" id="scrollTop" title="Scroll to top">↑</button>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-overlay" id="lb-overlay"></div>
+    <div class="lightbox-box">
+      <button class="lb-close" id="lb-close">✕</button>
+      <img class="lb-img" id="lb-img" src="" alt="" />
+      <div class="lb-info">
+        <div class="lb-left">
+          <span class="lb-title" id="lb-title"></span>
+          <span class="lb-category" id="lb-category"></span>
+        </div>
+        <div class="lb-nav">
+          <button class="lb-btn" id="lb-prev">&#8592;</button>
+          <span class="lb-counter" id="lb-counter"></span>
+          <button class="lb-btn" id="lb-next">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
